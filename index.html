@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>govbr-moodletheme-suite — Tema e Plugins Moodle no padrão DSGovBR</title>
+  <meta name="description" content="Hub de projetos open source da organização govbr-moodletheme-suite: tema e plugins Moodle alinhados ao Design System do Governo Federal do Brasil (DSGovBR)." />
+  <meta property="og:title" content="govbr-moodletheme-suite — Tema e Plugins Moodle no padrão DSGovBR" />
+  <meta property="og:description" content="Tema Moodle e ferramentas institucionais alinhadas ao Design System do Governo Federal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://govbr-moodletheme-suite.github.io" />
+
+  <!-- Typography: Fontshare (Satoshi + Cabinet Grotesk) -->
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=cabinet-grotesk@700,800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="img/logo.png" type="image/png" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="img/logo.png" alt="govbr-moodletheme-suite" class="brand-logo" />
+        <span>govbr-moodletheme-suite</span>
+        <span class="brand-badge">Org</span>
+      </a>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggleBtn" aria-label="Alternar Tema">
+          <i data-lucide="sun" id="themeIcon"></i>
+          <span id="themeLabel">Claro</span>
+        </button>
+        <a href="https://github.com/govbr-moodletheme-suite" target="_blank" rel="noopener" class="btn-secondary">
+          <i data-lucide="github"></i> GitHub Org
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <img src="img/logo.png" alt="govbr-moodletheme-suite" class="hero-logo" />
+      <div class="hero-pill">
+        <i data-lucide="sparkles"></i> Ecossistema Open Source Moodle
+      </div>
+      <h1 class="hero-title">Tema & Plugins Moodle no padrão DSGovBR</h1>
+      <p class="hero-subtitle">
+        Tema institucional e plugins para o Moodle alinhados ao Design System do Governo Federal do Brasil (DSGovBR), promovendo identidade visual, acessibilidade e experiência unificada em ambientes virtuais de aprendizagem governamentais.
+      </p>
+
+      <!-- SEARCH BAR -->
+      <div class="search-box">
+        <i data-lucide="search"></i>
+        <input type="text" id="searchInput" class="search-input" placeholder="Buscar por nome, tipo ou funcionalidade..." aria-label="Buscar plugin" />
+      </div>
+    </section>
+
+    <!-- SEÇÃO 1: TEMA & PLUGINS -->
+    <section class="category-section" id="theme-plugins">
+      <div class="section-intro">
+        <div class="section-badge"><i data-lucide="palette"></i> Tema & Plugins</div>
+        <h2 class="section-title">🎨 Tema & Plugins Moodle</h2>
+        <p class="section-desc">
+          Repositórios da organização, incluindo o tema institucional DSGovBR e os plugins de bloco planejados.
+        </p>
+      </div>
+
+      <div class="section-grid">
+        <!-- 1. MOODLE-THEME_GOVBR -->
+        <article class="repo-card is-wip" data-search="moodle-theme_govbr tema govbr dsgovbr boost design system governo federal">
+          <div>
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="card-icon">🎨</span>
+                <h3 class="card-title">moodle-theme_govbr</h3>
+              </div>
+            </div>
+            <p class="card-desc">
+              Tema Moodle (Boost child) alinhado ao Design System do Governo Federal (DSGovBR): identidade visual, cores, tipografia e componentes institucionais.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Moodle Theme</span>
+              <span class="tag">DSGovBR</span>
+              <span class="tag tag-wip">Em desenvolvimento</span>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <a href="https://github.com/govbr-moodletheme-suite/moodle-theme_govbr" target="_blank" rel="noopener" class="repo-link">
+              GitHub <i data-lucide="external-link"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© govbr-moodletheme-suite — Licença GPL v3. Desenvolvido para a comunidade Moodle.</p>
+      <p style="margin-top: 0.5rem;">
+        <a href="https://github.com/govbr-moodletheme-suite" target="_blank" rel="noopener">Organização no GitHub</a> &bull;
+        <a href="https://github.com/kelsoncm" target="_blank" rel="noopener">@kelsoncm</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
